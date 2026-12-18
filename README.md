@@ -36,7 +36,7 @@ Total: **30,838** lines of code across **254** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,604 · **Forks**: 621 · **Open issues**: 197 · **Contributors**: 14
+- **Stars**: 5,607 · **Forks**: 623 · **Open issues**: 197 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **30,838** lines of code across **254** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 9 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 13 | 0 |
-| 90d | 2026-09-17 | 6 | 73 | 0 | 63 | 23 | 80 |
-| last180d | 2026-06-19 | 20 | 147 | 0 | 127 | 24 | 170 |
-| 360d | 2025-12-21 | 33 | 187 | 0 | 172 | 25 | 281 |
-| last720d | 2024-12-26 | 33 | 187 | 0 | 172 | 25 | 287 |
+| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 8 | 0 |
+| last60d | 2026-10-19 | 0 | 0 | 0 | 0 | 9 | 0 |
+| 90d | 2026-09-19 | 6 | 73 | 0 | 63 | 23 | 80 |
+| last180d | 2026-06-21 | 20 | 147 | 0 | 127 | 24 | 170 |
+| 360d | 2025-12-23 | 33 | 187 | 0 | 172 | 25 | 281 |
+| last720d | 2024-12-28 | 33 | 187 | 0 | 172 | 25 | 287 |
 
 ## Release assets
 
@@ -68,4 +68,4 @@ Install metadata for obsidian-mind lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:33:07Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:03:48Z._
