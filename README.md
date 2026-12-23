@@ -14,14 +14,14 @@ x install obsidian-mind
 
 ## Code insight
 
-Total: **30,838** lines of code across **254** files in the top 5 languages.
+Total: **32,227** lines of code across **266** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 30,130 | 10,593 | 3,673 | 164 |
-| Json | 379 | 0 | 0 | 6 |
+| TypeScript | 31,498 | 10,830 | 3,848 | 176 |
+| Json | 400 | 0 | 0 | 6 |
 | JavaScript | 329 | 185 | 29 | 2 |
-| Markdown | 0 | 7,198 | 2,946 | 82 |
+| Markdown | 0 | 7,256 | 2,953 | 82 |
 
 ## Source
 
@@ -30,34 +30,34 @@ Total: **30,838** lines of code across **254** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v10.0.0` (2026-10-12)
-- **Last commit**: 2026-10-17
+- **Latest**: `v10.1.0` (2026-12-22)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 5,616 · **Forks**: 622 · **Open issues**: 197 · **Contributors**: 14
+- **Stars**: 5,617 · **Forks**: 622 · **Open issues**: 204 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 187 · **Open PRs**: 0 · **Closed issues**: 172 · **Open issues**: 25 · **Commits**: 287
+- **Releases**: 34 · **Merged PRs**: 193 · **Open PRs**: 0 · **Closed issues**: 178 · **Open issues**: 26 · **Commits**: 294
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 8 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 9 | 0 |
-| 90d | 2026-09-23 | 6 | 73 | 0 | 63 | 23 | 80 |
-| last180d | 2026-06-25 | 20 | 147 | 0 | 127 | 24 | 170 |
-| 360d | 2025-12-27 | 33 | 187 | 0 | 172 | 25 | 281 |
-| last720d | 2025-01-01 | 33 | 187 | 0 | 172 | 25 | 287 |
+| 30d | 2026-11-23 | 1 | 6 | 0 | 6 | 9 | 7 |
+| last60d | 2026-10-24 | 1 | 6 | 0 | 6 | 10 | 7 |
+| 90d | 2026-09-24 | 7 | 79 | 0 | 69 | 24 | 87 |
+| last180d | 2026-06-26 | 21 | 153 | 0 | 133 | 25 | 177 |
+| 360d | 2025-12-28 | 34 | 193 | 0 | 178 | 26 | 288 |
+| last720d | 2025-01-02 | 34 | 193 | 0 | 178 | 26 | 294 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [obsidian-mind-v10.0.0.zip](https://github.com/breferrari/obsidian-mind/releases/download/v10.0.0/obsidian-mind-v10.0.0.zip) | 4.7 MiB | `other` |
+| [obsidian-mind-v10.1.0.zip](https://github.com/breferrari/obsidian-mind/releases/download/v10.1.0/obsidian-mind-v10.1.0.zip) | 4.7 MiB | `other` |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for obsidian-mind lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:13:09Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:10:30Z._
